@@ -1,1 +1,0 @@
-Just trying to understand where is the sidebar.
